@@ -1,0 +1,14 @@
+BG = "#05080f"
+PANEL = "#0a1224"
+PANEL_EDGE = "#12305a"
+CYAN = "#00e5ff"
+BLUE = "#2979ff"
+TEXT = "#d6e4ff"
+MUTED = "#6b7fa3"
+GREEN = "#2bff9a"
+RED = "#ff4d6d"
+AMBER = "#ffb02e"
+FONT = ("Helvetica Neue", 13)
+FONT_SMALL = ("Helvetica Neue", 11)
+FONT_MONO = ("Menlo", 12)
+FONT_TITLE = ("Helvetica Neue", 11, "bold")
